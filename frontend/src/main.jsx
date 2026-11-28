@@ -387,7 +387,7 @@ function SimulationDashboard() {
 
   const nav = [
     ['dashboard', 'Dashboard', LayoutDashboard],
-    ['optimization', 'Optimization Center', Cpu],
+    ['optimization', 'Infrastructure Audit', Cpu],
     ['fleet', 'GPU Fleet', Server],
     ['crossworkload', 'Cross-Workload AI', Cpu],
     ['quality', 'Quality Gate', ShieldCheck],
